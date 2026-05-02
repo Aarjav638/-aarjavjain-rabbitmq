@@ -4,6 +4,13 @@
   "description": "This is a wrapper package on the top of amqplib to allow a singleton instance with in microservices",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aarjav638/-aarjavjain-rabbitmq.git"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "tsc",
