@@ -1,0 +1,29 @@
+{
+  "name": "@aarjavjain/rabbitmq",
+  "version": "1.1.2",
+  "description": "This is a wrapper package on the top of amqplib to allow a singleton instance with in microservices",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "microservices",
+    "rabbitMq",
+    "message queues"
+  ],
+  "author": "Aarjav Jain",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "amqplib": "^1.0.3",
+    "@types/amqplib": "^0.10.8"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
